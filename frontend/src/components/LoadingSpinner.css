@@ -1,0 +1,139 @@
+/* LoadingSpinner.css */
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 600px;
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.spinner-wrapper {
+  background: white;
+  border-radius: 12px;
+  padding: 60px 40px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+}
+
+.spinner {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 30px;
+  border: 4px solid #f0f0f0;
+  border-top: 4px solid #667eea;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spinner-wrapper h2 {
+  color: #667eea;
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+}
+
+.agent-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.step {
+  background: #f5f7fa;
+  border-radius: 8px;
+  padding: 15px 10px;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.step:hover {
+  transform: scale(1.05);
+  background: #e8f0ff;
+}
+
+.step-icon {
+  font-size: 2rem;
+  margin-bottom: 8px;
+  animation: bounce 1s infinite;
+}
+
+.step:nth-child(2) .step-icon {
+  animation-delay: 0.1s;
+}
+
+.step:nth-child(3) .step-icon {
+  animation-delay: 0.2s;
+}
+
+.step:nth-child(4) .step-icon {
+  animation-delay: 0.3s;
+}
+
+.step:nth-child(5) .step-icon {
+  animation-delay: 0.4s;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.step p {
+  font-size: 0.8rem;
+  color: #666;
+  margin: 0;
+  font-weight: 500;
+}
+
+.loading-tip {
+  color: #999;
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+@media (max-width: 600px) {
+  .spinner-wrapper {
+    padding: 40px 20px;
+  }
+
+  .spinner-wrapper h2 {
+    font-size: 1.2rem;
+  }
+
+  .agent-steps {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .step {
+    padding: 12px 8px;
+  }
+
+  .step-icon {
+    font-size: 1.5rem;
+  }
+
+  .step p {
+    font-size: 0.75rem;
+  }
+}

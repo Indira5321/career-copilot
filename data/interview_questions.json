@@ -1,0 +1,8 @@
+[
+  {"role": "Data Analyst", "questions": ["Explain a time you found an insight in messy data.", "How do you handle missing values?", "Write a SQL query to find duplicate rows."]},
+  {"role": "Frontend Developer", "questions": ["Explain the virtual DOM.", "How do you optimize React performance?", "What is CSS specificity?"]},
+  {"role": "Data Scientist", "questions": ["Explain bias-variance tradeoff.", "How do you prevent overfitting?", "Walk through your ML project pipeline."]},
+  {"role": "Product Manager", "questions": ["How do you prioritize features?", "Tell me about a product decision that failed.", "How do you handle disagreement with engineering?"]},
+  {"role": "Backend Developer", "questions": ["How would you design a rate limiter?", "Explain database indexing.", "How do you handle API versioning?"]},
+  {"role": "DevOps Engineer", "questions": ["Walk through a CI/CD pipeline you built.", "How do you handle secrets management?", "Explain blue-green deployment."]}
+]

@@ -1,0 +1,8 @@
+[
+  {"role": "Data Analyst", "required_skills": ["SQL", "Excel", "Python", "Power BI", "Statistics", "Data Cleaning"]},
+  {"role": "Frontend Developer", "required_skills": ["JavaScript", "React", "HTML", "CSS", "Git", "REST APIs"]},
+  {"role": "Data Scientist", "required_skills": ["Python", "Machine Learning", "Pandas", "SQL", "Statistics", "Deep Learning"]},
+  {"role": "Product Manager", "required_skills": ["Roadmapping", "Stakeholder Management", "Agile", "Analytics", "Communication"]},
+  {"role": "Backend Developer", "required_skills": ["Python", "Node.js", "APIs", "Databases", "System Design", "Docker"]},
+  {"role": "DevOps Engineer", "required_skills": ["CI/CD", "Docker", "Kubernetes", "AWS", "Linux", "Scripting"]}
+]
